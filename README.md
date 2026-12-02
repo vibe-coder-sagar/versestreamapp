@@ -18,23 +18,23 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 72)
+## 📲 APK Downloads & Builds (v2.0 — Build 73)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 72`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 73`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
 
 | Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
-| 🌟 **Universal APK** *(Recommended)* | All Android Phones & TVs | **93.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.V2.0.apk) |
-| ⚡ **64-bit ARM** | `arm64-v8a` (Modern Devices) | **50.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-arm64-v8a-release.V2.0.apk) |
-| 📱 **32-bit ARM** | `armeabi-v7a` (Legacy & 32-bit TVs) | **49.2 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-armeabi-v7a-release.V2.0.apk) |
-| 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **51.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
-| 🖥️ **Emulator x86** | 32-bit PC Emulators | **51.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
+| 🌟 **Universal APK** *(Recommended)* | All Android Phones & TVs | **95.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.V2.0.apk) |
+| ⚡ **64-bit ARM** | `arm64-v8a` (Modern Devices) | **52.4 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-arm64-v8a-release.V2.0.apk) |
+| 📱 **32-bit ARM** | `armeabi-v7a` (Legacy & 32-bit TVs) | **50.7 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-armeabi-v7a-release.V2.0.apk) |
+| 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **52.9 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
+| 🖥️ **Emulator x86** | 32-bit PC Emulators | **52.9 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
 
-### 🆕 What's New in v2.0 (Build 72)
+### 🆕 What's New in v2.0 (Build 73)
 - 📺 **Android TV & 32-bit / 1GB RAM Optimization:** Tuned ExoPlayer buffering & bandwidth startup, reduced Coil memory footprint (`RGB_565` & disabled heavy blur/crossfade on low-RAM TVs) for smoother playback with fewer glitches.
 - 🎯 **TV Detail Page Focus & Yellow Border:** Opening any movie or series now focuses `Play` / `Resume` / first `Episode` by default with a yellow glowing focus border.
 - 🧩 **Curated 24 Providers & Pin/Unpin Sorting:** Streamlined default providers to 24 fast, duplicate-free providers (plus Live TV), and fixed Pin/Unpin to move providers to the top/bottom immediately.
-- 👥 **Watch Together & Glossy Red Glass UI:** Synced movie & show streaming with Video/Voice Call, plus in-app auto-updates powered by [`update.json`](update.json) (`versionCode: 72`, `versionName: "2.0"`).
+- 👥 **Watch Together & Glossy Red Glass UI:** Synced movie & show streaming with Video/Voice Call, plus in-app auto-updates powered by [`update.json`](update.json) (`versionCode: 73`, `versionName: "2.0"`).
 
 ---
 
