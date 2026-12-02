@@ -18,9 +18,9 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 71)
+## 📲 APK Downloads & Builds (v2.0 — Build 72)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 71`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 72`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
 
 | Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,11 +30,11 @@ Download the latest stable **VerseStream v2.0** (`versionCode: 71`) APK release 
 | 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **51.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
 | 🖥️ **Emulator x86** | 32-bit PC Emulators | **51.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
 
-### 🆕 What's New in v2.0 (Build 71)
+### 🆕 What's New in v2.0 (Build 72)
 - 📺 **Android TV & 32-bit / 1GB RAM Optimization:** Tuned ExoPlayer buffering & bandwidth startup, reduced Coil memory footprint (`RGB_565` & disabled heavy blur/crossfade on low-RAM TVs) for smoother playback with fewer glitches.
 - 🎯 **TV Detail Page Focus & Yellow Border:** Opening any movie or series now focuses `Play` / `Resume` / first `Episode` by default with a yellow glowing focus border.
 - 🧩 **Curated 24 Providers & Pin/Unpin Sorting:** Streamlined default providers to 24 fast, duplicate-free providers (plus Live TV), and fixed Pin/Unpin to move providers to the top/bottom immediately.
-- 👥 **Watch Together & Glossy Red Glass UI:** Synced movie & show streaming with Video/Voice Call, plus in-app auto-updates powered by [`update.json`](update.json) (`versionCode: 71`, `versionName: "2.0"`).
+- 👥 **Watch Together & Glossy Red Glass UI:** Synced movie & show streaming with Video/Voice Call, plus in-app auto-updates powered by [`update.json`](update.json) (`versionCode: 72`, `versionName: "2.0"`).
 
 ---
 
