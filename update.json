@@ -1,5 +1,5 @@
 {
-  "versionCode": 73,
+  "versionCode": 74,
   "versionName": "2.0",
   "updateUrl": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk",
   "updateUrls": {
@@ -13,6 +13,6 @@
     "emulator-x86": "https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk",
     "universal": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 73):\n• VerseStream Premium (₹99/mo): Ad-Free + 4K Ultra HD Servers Unlocked across Mobile, Android TV & Emulators\n• Faster Detail Pages (background preloading) + Default 1080p Playback\n• Single Member Profile with Golden Crown Border + Mobile Live TV fixes",
+  "changelog": "VerseStream v2.0 (Build 74):\n• Curated Desi, AllForU & Ayu-CloudStream-Games Repos (MoviesHunt default)\n• New MultiMedia Tab (LiveTV India/India 2, SmartTube, Dramas, Games + Dedicated Search)\n• Repo Download All & Long-Press Multi-Select + Zero External Popups\n• Hindi Audio & 1080p Default + Fast Server Skip + Dynamic Range Compressor Enabled by Default",
   "forceUpdate": true
 }
