@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,7 +8,13 @@
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
     body {
       min-height: 100vh;
       display: flex;
@@ -17,6 +24,7 @@
       background: radial-gradient(circle at top, #3a0b14 0%, #140408 55%, #070203 100%);
       color: #fff;
     }
+
     .card {
       width: 100%;
       max-width: 420px;
@@ -27,6 +35,7 @@
       text-align: center;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
     }
+
     .badge {
       display: inline-block;
       padding: 5px 12px;
@@ -39,8 +48,20 @@
       letter-spacing: 0.5px;
       margin-bottom: 14px;
     }
-    h1 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
-    p { font-size: 14px; color: #d1d5db; line-height: 1.5; margin-bottom: 14px; }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #d1d5db;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
     .timer {
       font-size: 12.5px;
       font-weight: 700;
@@ -48,6 +69,7 @@
       margin-bottom: 14px;
       min-height: 18px;
     }
+
     label {
       display: block;
       text-align: left;
@@ -56,6 +78,7 @@
       color: #ffd600;
       margin-bottom: 6px;
     }
+
     .code-input {
       width: 100%;
       padding: 14px;
@@ -71,7 +94,12 @@
       margin-bottom: 18px;
       outline: none;
     }
-    .code-input:focus { border-color: #ffd600; background: rgba(255, 255, 255, 0.1); }
+
+    .code-input:focus {
+      border-color: #ffd600;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
     .btn {
       width: 100%;
       border: none;
@@ -84,7 +112,12 @@
       background: linear-gradient(90deg, #ff385c 0%, #ff6b35 50%, #ff8a00 100%);
       box-shadow: 0 8px 24px rgba(255, 81, 47, 0.4);
     }
-    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
     .status {
       margin-top: 18px;
       padding: 12px;
@@ -93,9 +126,28 @@
       line-height: 1.45;
       display: none;
     }
-    .status.ok { display: block; background: rgba(74, 222, 128, 0.14); border: 1px solid #4ade80; color: #bbf7d0; }
-    .status.err { display: block; background: rgba(248, 113, 113, 0.15); border: 1px solid #f87171; color: #fecaca; }
-    .status.info { display: block; background: rgba(255, 214, 0, 0.12); border: 1px solid rgba(255, 214, 0, 0.55); color: #fef08a; }
+
+    .status.ok {
+      display: block;
+      background: rgba(74, 222, 128, 0.14);
+      border: 1px solid #4ade80;
+      color: #bbf7d0;
+    }
+
+    .status.err {
+      display: block;
+      background: rgba(248, 113, 113, 0.15);
+      border: 1px solid #f87171;
+      color: #fecaca;
+    }
+
+    .status.info {
+      display: block;
+      background: rgba(255, 214, 0, 0.12);
+      border: 1px solid rgba(255, 214, 0, 0.55);
+      color: #fef08a;
+    }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -106,7 +158,11 @@
       padding: 20px;
       z-index: 9999;
     }
-    .modal-backdrop.open { display: flex; }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
     .modal {
       width: 100%;
       max-width: 360px;
@@ -117,6 +173,7 @@
       text-align: center;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
     }
+
     .modal-icon {
       width: 56px;
       height: 56px;
@@ -129,10 +186,22 @@
       line-height: 52px;
       font-weight: 800;
     }
-    .modal h2 { font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 8px; }
-    .modal p { font-size: 13.5px; color: #d1d5db; margin-bottom: 18px; }
+
+    .modal h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .modal p {
+      font-size: 13.5px;
+      color: #d1d5db;
+      margin-bottom: 18px;
+    }
   </style>
 </head>
+
 <body>
   <div class="card">
     <div class="badge">VERSESTREAM TV / EMULATOR LOGIN</div>
@@ -140,7 +209,8 @@
     <p>Enter the 6-character TV Code shown next to the QR code (e.g. XD6H2Z), then sign in with Gmail.</p>
     <div id="timerText" class="timer"></div>
     <label for="pairCodeInput">6-CHARACTER TV CODE</label>
-    <input id="pairCodeInput" class="code-input" type="text" maxlength="6" placeholder="XD6H2Z" autocomplete="off" autocapitalize="characters" />
+    <input id="pairCodeInput" class="code-input" type="text" maxlength="6" placeholder="XD6H2Z" autocomplete="off"
+      autocapitalize="characters" />
     <button id="loginBtn" type="button" class="btn">Continue with Google (Gmail)</button>
     <div id="statusBox" class="status"></div>
   </div>
@@ -150,7 +220,8 @@
       <div class="modal-icon">✓</div>
       <h2>Login Successful!</h2>
       <p id="modalMsg">Your Google account is now signed in on your TV / Emulator.</p>
-      <button type="button" class="btn" onclick="document.getElementById('successModal').classList.remove('open')">Done</button>
+      <button type="button" class="btn"
+        onclick="document.getElementById('successModal').classList.remove('open')">Done</button>
     </div>
   </div>
 
@@ -245,7 +316,7 @@
         await loadScript("https://cdn.jsdelivr.net/npm/firebase@10.14.1/firebase-auth-compat.js");
       }
       if (!firebase.apps || firebase.apps.length === 0) {
-        firebase.initializeApp(firebaseConfig);
+        fireb ase.initializeApp(firebaseConfig);
       }
       firebaseReady = true;
     }
@@ -253,9 +324,19 @@
     async function completeSession(result, enteredCode) {
       const user = result.user;
       const cred = firebase.auth.GoogleAuthProvider.credentialFromResult(result);
-      const idToken = cred && cred.idToken;
-      if (!idToken) {
-        throw new Error("Google ID token was not returned. Please try again.");
+      const tokenResp = result && result._tokenResponse ? result._tokenResponse : {};
+      const idToken =
+        (cred && cred.idToken) ||
+        tokenResp.oauthIdToken ||
+        (result && result.credential && result.credential.idToken) ||
+        "";
+      const accessToken =
+        (cred && cred.accessToken) ||
+        tokenResp.oauthAccessToken ||
+        (result && result.credential && result.credential.accessToken) ||
+        "";
+      if (!idToken && !accessToken) {
+        throw new Error("Google token was not returned. Please try again.");
       }
       setStatus("Sending login to your TV / Emulator...", "info");
       const resp = await fetch("/api/tv-session", {
@@ -265,6 +346,7 @@
           sessionId,
           pairCode: enteredCode,
           idToken,
+          accessToken,
           email: (user && user.email) || "",
           displayName: (user && user.displayName) || ""
         })
@@ -276,7 +358,7 @@
       const emailText = (user && user.email) || "Google User";
       loginBtn.disabled = true;
       setStatus("✓ Signed in as " + emailText + "! Your TV / Emulator is logging in now.", "ok");
-      modalMsg.textContent = "Signed in as " + emailText + ". Your TV / Emulator is now logged in automatically!";
+      modalMsg.textConten= "in as " + emailText + ". Your TV / Emulator is now logged in automatically!";
       successModal.classList.add("open");
     }
 
@@ -343,4 +425,5 @@
     loginBtn.addEventListener("click", startGoogleLogin);
   </script>
 </body>
+
 </html>

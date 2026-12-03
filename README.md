@@ -18,9 +18,9 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 80)
+## 📲 APK Downloads & Builds (v2.0 — Build 81)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 80`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 81`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
 
 | Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |

@@ -93,14 +93,16 @@ const server = http.createServer((req, res) => {
           const sessionId = String(data.sessionId || '').trim();
           const pairCode = String(data.pairCode || '').trim().toUpperCase();
           const idToken = String(data.idToken || '').trim();
-          if (!sessionId || !pairCode || !idToken) {
+          const accessToken = String(data.accessToken || '').trim();
+          if (!sessionId || !pairCode || (!idToken && !accessToken)) {
             res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
-            res.end(JSON.stringify({ error: 'Missing sessionId, pairCode, or idToken' }));
+            res.end(JSON.stringify({ error: 'Missing sessionId, pairCode, or token' }));
             return;
           }
           tvSessions.set(sessionId, {
             pairCode,
             idToken,
+            accessToken,
             email: String(data.email || ''),
             displayName: String(data.displayName || ''),
             createdAt: Date.now(),
@@ -130,6 +132,7 @@ const server = http.createServer((req, res) => {
       res.end(JSON.stringify({
         status: 'authenticated',
         idToken: entry.idToken,
+        accessToken: entry.accessToken || '',
         email: entry.email,
         displayName: entry.displayName,
       }));
