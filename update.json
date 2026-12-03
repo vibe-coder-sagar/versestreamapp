@@ -1,5 +1,5 @@
 {
-  "versionCode": 77,
+  "versionCode": 78,
   "versionName": "2.0",
   "updateUrl": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk",
   "updateUrls": {
@@ -13,6 +13,6 @@
     "emulator-x86": "https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk",
     "universal": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 77) — Major Update:\n• Fixed Android TV & Emulator Player Crash: Added missing watch_together_player_overlay in TV player layout\n• TV Remote D-Pad Fix: Fixed OK/Enter tab switching (LiveTV, SmartTube, Dramas, Music, Games) & poster clicks + D-pad safe SearchBar\n• Rupees-Only ₹99/mo Plan: Removed USD/$10 pricing so all users see ₹99/mo (₹599) Razorpay offer\n• Zero-Buffering Smooth 1080p Playback, Resilient Cloudflare DoH + IPv4 DNS for LiveTV & TV/Emulator QR Google Login",
+  "changelog": "VerseStream v2.0 (Build 78) — Major Update:\n• Clean TV Player Focus Border: Yellow focus outline only with crisp white text/icons (removed dark focused fill)\n• Default Home Provider = MoviesHunt across Mobile, Android TV & Emulators\n• Faster LiveTV (JioTV India & India 2) loading with placeholder filtering\n• Fixed TV/Emulator player crash, TV remote OK/Enter tab switching, Rupees-only ₹99/mo plan & zero-buffering 1080p playback",
   "forceUpdate": true
 }
