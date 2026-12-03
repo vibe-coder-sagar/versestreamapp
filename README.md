@@ -18,18 +18,18 @@
 
 ---
 
-## 📲 APK Download (v2.0 — Build 82)
+## 📲 APK Download (v2.0 — Build 84)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 82`) single Universal APK compatible with all Android Phones, Android TV, Fire TV, and Emulators:
+Download the latest stable **VerseStream v2.0** (`versionCode: 84`) single Universal APK compatible with Android Phones, Android TV, Fire TV, and Emulators:
 
 | Package | Target Devices | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
-| 🌟 **Universal APK** (`VerseStream.apk`) | All Android Phones, TVs & Emulators | **91.4 MB** | [⬇️ Website](https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.apk) |
+| 🌟 **Universal APK** (`VerseStream.apk`) | All Android Phones, TVs & Emulators | **76.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.apk) |
 
-### 🆕 What's New in v2.0 (Build 82)
-- 📦 **Single Lightweight Universal APK (`91.4 MB`):** One universal build for all devices (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`) with unused locales trimmed.
-- 📺 **16:9 TV & Emulator Premium Screen:** Wide 2-column layout tailored for Android TV & Emulator screens with zero overflow.
-- ⚡ **Instant English Setup:** Skips the language selection step on first launch (defaults to English, goes straight to Layout Selection).
+### 🆕 What's New in v2.0 (Build 84)
+- 📦 **Single Universal APK (`76.8 MB`):** Compatible with Mobile (`armeabi-v7a` / 64-bit ARM), Android TV, Fire TV, and 32/64-bit Emulators (`x86`, `x86_64`) in one stable build.
+- 📺 **16:9 TV & Emulator Premium Screen:** Wide 2-column layout tailored for TV screens with QR + 6-char TV Code + Google Sign-In only (Email/Password inputs hidden on TV/Emulator).
+- 🎮 **Smoother TV Remote D-Pad & Instant English Setup:** Stable Compose keys for lag-free TV D-pad navigation, plus skips the language picker on first launch (defaults to English, straight to Layout Selection).
 - 📱 **TV & Emulator QR + 6-Char Alphanumeric Code Login:** Generates a unique QR code + mixed letters/numbers TV Code (e.g. `XD6H2Z`) with a 60-second countdown & auto-refresh, synced via `/api/tv-session`.
 - 🎬 **Smooth Zero-Buffering 1080p Playback & TV Remote Control:** Clean yellow focus border on TV player controls, **OK / Enter** D-pad navigation in MultiMedia (`LiveTV`, `SmartTube`, `Dramas`, `Music`, `Games`), **MoviesHunt** default home provider, and unified **₹99/mo** (`~~₹599~~`) Premium plan (`versionCode: 82`, `versionName: "2.0"`).
 

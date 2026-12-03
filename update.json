@@ -1,10 +1,10 @@
 {
-  "versionCode": 82,
+  "versionCode": 84,
   "versionName": "2.0",
   "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk",
   "updateUrls": {
     "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 82) — Single Universal Build:\n• Single Lightweight Universal APK (91.4 MB) compatible with all Android Phones, Android TV, Fire TV & Emulators\n• 16:9 TV & Emulator Premium Screen: Wide 2-column layout tailored for TV screens (no overflow or cramped bars)\n• Instant English Setup: Skips language selection on first launch (defaults to English, straight to Layout Selection)\n• Working TV & Emulator QR + 6-Char Alphanumeric Code Login (60s auto-refresh) + Zero-Buffering 1080p Playback",
+  "changelog": "VerseStream v2.0 (Build 84) — Universal Mobile, TV & Emulator Build (76.8 MB):\n• Compatible with Mobile (ARM), Android TV, Fire TV & 32/64-bit Emulators in one VerseStream.apk (76.8 MB)\n• 16:9 TV & Emulator Premium Screen (QR + 6-Char TV Code + Google Sign-In only; Email/Password hidden on TV/Emulator)\n• Smoother TV Remote D-Pad Navigation & Instant English Setup (skips language picker)\n• Zero-Buffering 1080p Playback, Fast Source Switching & MoviesHunt Default Provider",
   "forceUpdate": true
 }
