@@ -18,23 +18,20 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 81)
+## 📲 APK Download (v2.0 — Build 82)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 81`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 82`) single Universal APK compatible with all Android Phones, Android TV, Fire TV, and Emulators:
 
-| Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
+| Package | Target Devices | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
-| 🌟 **Universal APK** *(Recommended)* | All Android Phones & TVs | **95.4 MB** | [⬇️ Website](https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.V2.0.apk) |
-| ⚡ **64-bit ARM** | `arm64-v8a` (Modern Devices) | **52.5 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-arm64-v8a-release.V2.0.apk) |
-| 📱 **32-bit ARM** | `armeabi-v7a` (Legacy & 32-bit TVs) | **50.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-armeabi-v7a-release.V2.0.apk) |
-| 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **53.0 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
-| 🖥️ **Emulator x86** | 32-bit PC Emulators | **52.9 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
+| 🌟 **Universal APK** (`VerseStream.apk`) | All Android Phones, TVs & Emulators | **91.4 MB** | [⬇️ Website](https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.apk) |
 
-### 🆕 What's New in v2.0 (Build 80)
-- 📱 **Working TV & Emulator QR + 6-Char Alphanumeric Code Login:** Generates a unique QR code + mixed letters/numbers TV Code (e.g. `XD6H2Z`) with a **60-second countdown** and automatic refresh, verified via SHA-256 and `/api/tv-session` relay (no Firestore 403 errors).
-- 📺 **Faster LiveTV Loading & TV Remote Control:** Added 10s per-provider timeout + placeholder filtering for `LiveTV` (`JioTV` India & India 2), plus **OK / Enter** D-pad tab & card navigation in MultiMedia.
-- 🎮 **Clean TV Player Focus & Zero-Buffering 1080p:** White text/icons with yellow `#FFD600` focus border only, fixed TV player crash (`watch_together_player_overlay`), fixed 2–4s rebuffering loops, and fast `6s` dead-source switching.
-- 🏠 **MoviesHunt Default & Rupees-Only ₹99/mo Plan:** Enforced **MoviesHunt** as default home provider across all devices and unified **₹99/mo** (`~~₹599~~`) Razorpay plan (`versionCode: 80`, `versionName: "2.0"`).
+### 🆕 What's New in v2.0 (Build 82)
+- 📦 **Single Lightweight Universal APK (`91.4 MB`):** One universal build for all devices (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`) with unused locales trimmed.
+- 📺 **16:9 TV & Emulator Premium Screen:** Wide 2-column layout tailored for Android TV & Emulator screens with zero overflow.
+- ⚡ **Instant English Setup:** Skips the language selection step on first launch (defaults to English, goes straight to Layout Selection).
+- 📱 **TV & Emulator QR + 6-Char Alphanumeric Code Login:** Generates a unique QR code + mixed letters/numbers TV Code (e.g. `XD6H2Z`) with a 60-second countdown & auto-refresh, synced via `/api/tv-session`.
+- 🎬 **Smooth Zero-Buffering 1080p Playback & TV Remote Control:** Clean yellow focus border on TV player controls, **OK / Enter** D-pad navigation in MultiMedia (`LiveTV`, `SmartTube`, `Dramas`, `Music`, `Games`), **MoviesHunt** default home provider, and unified **₹99/mo** (`~~₹599~~`) Premium plan (`versionCode: 82`, `versionName: "2.0"`).
 
 ---
 

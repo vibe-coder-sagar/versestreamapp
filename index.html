@@ -113,9 +113,9 @@
           "price": "0",
           "priceCurrency": "USD"
         },
-        "downloadUrl": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk",
+        "downloadUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk",
         "fileFormat": "application/vnd.android.package-archive",
-        "fileSize": "95.4MB",
+        "fileSize": "91.4MB",
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
@@ -140,7 +140,7 @@
             "name": "Where can I download the official VerseStream APK for Android and Android TV?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can download the official stable VerseStream APK directly from versestreamapp.com. We offer architecture-optimized builds: Universal APK (95.4 MB) for all phones & TVs, 64-bit ARM (52.5 MB), 32-bit ARM (50.8 MB), and PC emulator builds."
+              "text": "You can download the official stable VerseStream Universal APK (91.4 MB) directly from versestreamapp.com — compatible with all Android phones, Android TV, Fire TV, and emulators."
             }
           },
           {
@@ -378,7 +378,8 @@
 
       <!-- Navigation Links -->
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
-        <a href="#download-app" class="hover:text-[#FF6B35] transition">Downloads</a>
+        <a href="/downloads/VerseStream%20Apk/VerseStream.apk" download="VerseStream.apk"
+          class="hover:text-[#FF6B35] transition">Downloads</a>
         <a href="#server-and-source" class="hover:text-[#FF6B35] transition">Features</a>
         <a href="#player-engine" class="hover:text-[#FF6B35] transition">Player Engine</a>
         <a href="#guides" class="hover:text-[#FF6B35] transition">Guides &amp; FAQ</a>
@@ -401,8 +402,8 @@
           </svg>
           Telegram
         </a>
-        <a href="/downloads/universal/VerseStream%20V2.0.apk" download="VerseStream V2.0.apk"
-          onclick="handleApkDownload(event, '/downloads/universal/VerseStream%20V2.0.apk', 'VerseStream V2.0.apk', 'universal')"
+        <a href="/downloads/VerseStream%20Apk/VerseStream.apk" download="VerseStream.apk"
+          onclick="handleApkDownload(event, '/downloads/VerseStream%20Apk/VerseStream.apk', 'VerseStream.apk', 'universal')"
           class="no-popunder px-4 py-2 rounded-full text-xs font-extrabold text-white bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] hover:opacity-95 shadow-[0_4px_16px_rgba(255,56,92,0.45)] hover:scale-[1.03] active:scale-[0.98] transition">
           Get APK
         </a>
@@ -447,8 +448,8 @@
             class="flex flex-col md:flex-row justify-center items-stretch md:items-center gap-4 mb-8 mt-4 w-full max-w-4xl px-4">
 
             <!-- Download App Button (Styled to Match Logo Theme) -->
-            <a href="/downloads/universal/VerseStream%20V2.0.apk" download="VerseStream V2.0.apk"
-              onclick="handleApkDownload(event, '/downloads/universal/VerseStream%20V2.0.apk', 'VerseStream V2.0.apk', 'universal')"
+            <a href="/downloads/VerseStream%20Apk/VerseStream.apk" download="VerseStream.apk"
+              onclick="handleApkDownload(event, '/downloads/VerseStream%20Apk/VerseStream.apk', 'VerseStream.apk', 'universal')"
               class="no-popunder group relative flex flex-col items-center justify-center w-full md:w-72 px-6 py-5 rounded-2xl bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] text-white transition-all duration-300 hover:scale-[1.03] shadow-[0_10px_35px_-5px_rgba(255,56,92,0.55),0_4px_18px_-2px_rgba(255,107,53,0.4)] hover:shadow-[0_14px_45px_-4px_rgba(255,56,92,0.75),0_6px_22px_-2px_rgba(255,107,53,0.55)] active:scale-[0.98] border border-white/20 overflow-hidden">
               <div
                 class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
@@ -1068,264 +1069,6 @@
       </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- DOWNLOAD APP SECTION                       -->
-    <!-- ========================================== -->
-    <section id="download-app" class="max-w-5xl mx-auto px-6 py-16 scroll-mt-20">
-      <div class="text-center mb-10">
-        <div
-          class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 mb-3">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          Latest Release v2.0 (Build 73) — Freshly Updated
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-2">
-          📲 Download the VerseStream App
-        </h2>
-        <p class="text-sm text-gray-400 max-w-xl mx-auto">
-          Ad streaming optimized &bull; Fast-buffer engine &bull; Direct CDN download for Android, Android TV &amp; Fire
-          TV
-        </p>
-      </div>
-
-      <!-- Download Cards Grid -->
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
-        <!-- 1. Universal APK -->
-        <a href="/downloads/universal/VerseStream%20V2.0.apk" download="VerseStream V2.0.apk"
-          onclick="handleApkDownload(event, '/downloads/universal/VerseStream%20V2.0.apk', 'VerseStream V2.0.apk', 'universal')"
-          class="no-popunder group rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#FF385C]/60 backdrop-blur-lg shadow-xl hover:shadow-[0_12px_30px_rgba(255,56,92,0.25)] transition-all duration-300 p-6 flex flex-col items-center hover:-translate-y-1">
-          <div class="w-full mb-4">
-            <div class="flex items-center justify-between mb-2">
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#FF385C]/15 text-[#FF8A00] border border-[#FF385C]/40">Recommended</span>
-              <span class="text-xs text-gray-400">All Devices</span>
-            </div>
-            <h3 class="text-xl font-bold text-white group-hover:text-[#FF6B35] transition">Universal APK</h3>
-            <p class="text-sm text-gray-400 mt-1 leading-snug">Recommended if unsure: Android phones, Android TV and
-              Fire TV. Choose this when unsure.</p>
-          </div>
-          <div class="mt-auto w-full pt-4 border-t border-white/5">
-            <p class="text-xs text-gray-400 mb-2 flex items-center justify-between">
-              <span>📦 APK Size:</span>
-              <strong class="text-white text-sm">95.4 MB</strong>
-            </p>
-            <p class="text-xs text-gray-400 mb-3 flex items-center justify-between">
-              <span class="flex items-center gap-1.5 text-gray-300">
-                <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-                </svg>
-                Real Downloads:
-              </span>
-              <span
-                class="inline-flex items-center gap-1.5 font-bold text-emerald-400 text-xs bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/25"
-                id="dl-count-universal">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="count-value">0</span>
-              </span>
-            </p>
-            <span
-              class="block w-full py-2.5 rounded-full text-center text-white font-extrabold text-sm bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] shadow-[0_4px_18px_rgba(255,56,92,0.4)] group-hover:shadow-[0_6px_25px_rgba(255,56,92,0.6)] group-hover:scale-[1.02] active:scale-[0.98] transition-all">
-              Download APK
-            </span>
-          </div>
-        </a>
-
-        <!-- 2. 64-bit ARM Devices -->
-        <a href="/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk"
-          download="VerseStream-arm64-v8a-release V2.0.apk"
-          onclick="handleApkDownload(event, '/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk', 'VerseStream-arm64-v8a-release V2.0.apk', 'arm64')"
-          class="no-popunder group rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#FF385C]/60 backdrop-blur-lg shadow-xl hover:shadow-[0_12px_30px_rgba(255,56,92,0.25)] transition-all duration-300 p-6 flex flex-col items-center hover:-translate-y-1">
-          <div class="w-full mb-4">
-            <div class="flex items-center justify-between mb-2">
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/10 text-gray-300">Fastest</span>
-              <span class="text-xs text-gray-400">arm64-v8a</span>
-            </div>
-            <h3 class="text-xl font-bold text-white group-hover:text-[#FF6B35] transition">64-bit ARM Devices</h3>
-            <p class="text-sm text-gray-400 mt-1 leading-snug">For Android phones and TVs running 64-bit Android.</p>
-          </div>
-          <div class="mt-auto w-full pt-4 border-t border-white/5">
-            <p class="text-xs text-gray-400 mb-2 flex items-center justify-between">
-              <span>📦 APK Size:</span>
-              <strong class="text-white text-sm">52.5 MB</strong>
-            </p>
-            <p class="text-xs text-gray-400 mb-3 flex items-center justify-between">
-              <span class="flex items-center gap-1.5 text-gray-300">
-                <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-                </svg>
-                Real Downloads:
-              </span>
-              <span
-                class="inline-flex items-center gap-1.5 font-bold text-emerald-400 text-xs bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/25"
-                id="dl-count-arm64">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="count-value">0</span>
-              </span>
-            </p>
-            <span
-              class="block w-full py-2.5 rounded-full text-center text-white font-extrabold text-sm bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] shadow-[0_4px_18px_rgba(255,56,92,0.4)] group-hover:shadow-[0_6px_25px_rgba(255,56,92,0.6)] group-hover:scale-[1.02] active:scale-[0.98] transition-all">
-              Download APK
-            </span>
-          </div>
-        </a>
-
-        <!-- 3. 32-bit ARM Devices -->
-        <a href="/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk"
-          download="VerseStream-armeabi-v7a-release V2.0.apk"
-          onclick="handleApkDownload(event, '/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk', 'VerseStream-armeabi-v7a-release V2.0.apk', 'arm32')"
-          class="no-popunder group rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#FF385C]/60 backdrop-blur-lg shadow-xl hover:shadow-[0_12px_30px_rgba(255,56,92,0.25)] transition-all duration-300 p-6 flex flex-col items-center hover:-translate-y-1">
-          <div class="w-full mb-4">
-            <div class="flex items-center justify-between mb-2">
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/10 text-gray-300">Legacy</span>
-              <span class="text-xs text-gray-400">armeabi-v7a</span>
-            </div>
-            <h3 class="text-xl font-bold text-white group-hover:text-[#FF6B35] transition">32-bit ARM Devices</h3>
-            <p class="text-sm text-gray-400 mt-1 leading-snug">For Android phones, Android TV and Fire TV running 32-bit
-              Android.</p>
-          </div>
-          <div class="mt-auto w-full pt-4 border-t border-white/5">
-            <p class="text-xs text-gray-400 mb-2 flex items-center justify-between">
-              <span>📦 APK Size:</span>
-              <strong class="text-white text-sm">50.8 MB</strong>
-            </p>
-            <p class="text-xs text-gray-400 mb-3 flex items-center justify-between">
-              <span class="flex items-center gap-1.5 text-gray-300">
-                <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-                </svg>
-                Real Downloads:
-              </span>
-              <span
-                class="inline-flex items-center gap-1.5 font-bold text-emerald-400 text-xs bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/25"
-                id="dl-count-arm32">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="count-value">0</span>
-              </span>
-            </p>
-            <span
-              class="block w-full py-2.5 rounded-full text-center text-white font-extrabold text-sm bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] shadow-[0_4px_18px_rgba(255,56,92,0.4)] group-hover:shadow-[0_6px_25px_rgba(255,56,92,0.6)] group-hover:scale-[1.02] active:scale-[0.98] transition-all">
-              Download APK
-            </span>
-          </div>
-        </a>
-
-        <!-- 4. Emulator x86_64 (64-bit) -->
-        <a href="/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk"
-          download="VerseStream-x86_64-release V2.0.apk"
-          onclick="handleApkDownload(event, '/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk', 'VerseStream-x86_64-release V2.0.apk', 'x86_64')"
-          class="no-popunder group rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#FF385C]/60 backdrop-blur-lg shadow-xl hover:shadow-[0_12px_30px_rgba(255,56,92,0.25)] transition-all duration-300 p-6 flex flex-col items-center hover:-translate-y-1">
-          <div class="w-full mb-4">
-            <div class="flex items-center justify-between mb-2">
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/10 text-gray-300">Emulator</span>
-              <span class="text-xs text-gray-400">PC / Mac</span>
-            </div>
-            <h3 class="text-xl font-bold text-white group-hover:text-[#FF6B35] transition">Emulator x86_64 (64-bit)</h3>
-            <p class="text-sm text-gray-400 mt-1 leading-snug">For Android emulators or devices with a 64-bit x86
-              Android system. Usually for computer emulators.</p>
-          </div>
-          <div class="mt-auto w-full pt-4 border-t border-white/5">
-            <p class="text-xs text-gray-400 mb-2 flex items-center justify-between">
-              <span>📦 APK Size:</span>
-              <strong class="text-white text-sm">53.0 MB</strong>
-            </p>
-            <p class="text-xs text-gray-400 mb-3 flex items-center justify-between">
-              <span class="flex items-center gap-1.5 text-gray-300">
-                <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-                </svg>
-                Real Downloads:
-              </span>
-              <span
-                class="inline-flex items-center gap-1.5 font-bold text-emerald-400 text-xs bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/25"
-                id="dl-count-x86_64">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="count-value">0</span>
-              </span>
-            </p>
-            <span
-              class="block w-full py-2.5 rounded-full text-center text-white font-extrabold text-sm bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] shadow-[0_4px_18px_rgba(255,56,92,0.4)] group-hover:shadow-[0_6px_25px_rgba(255,56,92,0.6)] group-hover:scale-[1.02] active:scale-[0.98] transition-all">
-              Download APK
-            </span>
-          </div>
-        </a>
-
-        <!-- 5. Emulator x86 (32-bit) -->
-        <a href="/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk" download="VerseStream-x86-release V2.0.apk"
-          onclick="handleApkDownload(event, '/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk', 'VerseStream-x86-release V2.0.apk', 'x86')"
-          class="no-popunder group rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#FF385C]/60 backdrop-blur-lg shadow-xl hover:shadow-[0_12px_30px_rgba(255,56,92,0.25)] transition-all duration-300 p-6 flex flex-col items-center hover:-translate-y-1">
-          <div class="w-full mb-4">
-            <div class="flex items-center justify-between mb-2">
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/10 text-gray-300">Emulator</span>
-              <span class="text-xs text-gray-400">32-bit PC</span>
-            </div>
-            <h3 class="text-xl font-bold text-white group-hover:text-[#FF6B35] transition">Emulator x86 (32-bit)</h3>
-            <p class="text-sm text-gray-400 mt-1 leading-snug">For Android emulators or devices with a 32-bit x86
-              Android system. Usually for computer emulators.</p>
-          </div>
-          <div class="mt-auto w-full pt-4 border-t border-white/5">
-            <p class="text-xs text-gray-400 mb-2 flex items-center justify-between">
-              <span>📦 APK Size:</span>
-              <strong class="text-white text-sm">52.9 MB</strong>
-            </p>
-            <p class="text-xs text-gray-400 mb-3 flex items-center justify-between">
-              <span class="flex items-center gap-1.5 text-gray-300">
-                <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-                </svg>
-                Real Downloads:
-              </span>
-              <span
-                class="inline-flex items-center gap-1.5 font-bold text-emerald-400 text-xs bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/25"
-                id="dl-count-x86">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="count-value">0</span>
-              </span>
-            </p>
-            <span
-              class="block w-full py-2.5 rounded-full text-center text-white font-extrabold text-sm bg-gradient-to-r from-[#FF385C] via-[#FF6B35] to-[#FF8A00] shadow-[0_4px_18px_rgba(255,56,92,0.4)] group-hover:shadow-[0_6px_25px_rgba(255,56,92,0.6)] group-hover:scale-[1.02] active:scale-[0.98] transition-all">
-              Download APK
-            </span>
-          </div>
-        </a>
-
-      </div>
-
-      <!-- Advisory Box -->
-      <div class="mt-10 rounded-2xl bg-white/[0.04] border border-white/10 p-6 sm:p-7 backdrop-blur-md">
-        <div class="flex items-start gap-4">
-          <div class="text-3xl shrink-0">🔎</div>
-          <div>
-            <h4 class="text-lg font-bold text-white mb-2">Not sure which version to choose?</h4>
-            <p class="text-sm text-gray-300 leading-relaxed">
-              We recommend the <strong class="text-[#FF6B35]">Universal APK</strong> - start here for Android TV and
-              Fire TV if the OS architecture is unknown. Requires Android 7.0 or newer. Choose a smaller 32-bit or
-              64-bit APK only if you know which Android version your device uses. The emulator downloads are usually for
-              computers.
-            </p>
-            <div class="mt-4">
-              <a href="#guides"
-                class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#FF6B35] hover:text-[#FF8A00] hover:underline">
-                Read the installation, APK selection and v2.0 feature guide
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================== -->
     <!-- GUIDE TO SERVERS, SOURCES & DOWNLOADS      -->
     <!-- ========================================== -->
     <section id="server-and-source" class="bg-white/[0.02] backdrop-blur-lg border-y border-white/5 py-16 text-center">

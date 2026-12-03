@@ -1,18 +1,10 @@
 {
-  "versionCode": 81,
+  "versionCode": 82,
   "versionName": "2.0",
-  "updateUrl": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk",
+  "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk",
   "updateUrls": {
-    "arm64-v8a": "https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk",
-    "arm64": "https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk",
-    "armeabi-v7a": "https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk",
-    "arm32": "https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk",
-    "x86_64": "https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk",
-    "emulator-x86_64": "https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk",
-    "x86": "https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk",
-    "emulator-x86": "https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk",
-    "universal": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk"
+    "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 80) — Major Update:\n• Working TV & Emulator QR + Alphanumeric Code Login: Mixed 6-character code (e.g. XD6H2Z) with 60-second live countdown & auto-refresh, powered by /api/tv-session relay (zero Firestore 403 errors)\n• Clean TV Player Focus Border, MoviesHunt Default Provider & Rupees-Only ₹99/mo Plan\n• Zero-Buffering 1080p Playback, Fast Dead-Source Switching & LiveTV 10s Timeout",
+  "changelog": "VerseStream v2.0 (Build 82) — Single Universal Build:\n• Single Lightweight Universal APK (91.4 MB) compatible with all Android Phones, Android TV, Fire TV & Emulators\n• 16:9 TV & Emulator Premium Screen: Wide 2-column layout tailored for TV screens (no overflow or cramped bars)\n• Instant English Setup: Skips language selection on first launch (defaults to English, straight to Layout Selection)\n• Working TV & Emulator QR + 6-Char Alphanumeric Code Login (60s auto-refresh) + Zero-Buffering 1080p Playback",
   "forceUpdate": true
 }
