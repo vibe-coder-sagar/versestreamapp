@@ -20,7 +20,7 @@
     .card {
       width: 100%;
       max-width: 420px;
-      background: rgba(25, 7, 11, 0.92);
+      background: rgba(25, 7, 11, 0.94);
       border: 1.5px solid rgba(255, 138, 0, 0.45);
       border-radius: 22px;
       padding: 28px 24px;
@@ -40,7 +40,30 @@
       margin-bottom: 14px;
     }
     h1 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
-    p { font-size: 14px; color: #d1d5db; line-height: 1.5; margin-bottom: 22px; }
+    p { font-size: 14px; color: #d1d5db; line-height: 1.5; margin-bottom: 18px; }
+    label {
+      display: block;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffd600;
+      margin-bottom: 6px;
+    }
+    .code-input {
+      width: 100%;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(255, 214, 0, 0.5);
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 6px;
+      text-align: center;
+      margin-bottom: 18px;
+      outline: none;
+    }
+    .code-input:focus { border-color: #ffd600; background: rgba(255, 255, 255, 0.1); }
     .btn {
       width: 100%;
       border: none;
@@ -71,7 +94,9 @@
   <div class="card">
     <div class="badge">VERSESTREAM TV / EMULATOR LOGIN</div>
     <h1>Sign in with Google</h1>
-    <p>Confirm your Gmail account below to automatically sign in on your Android TV or Emulator.</p>
+    <p>Enter the 6-digit TV Code shown next to the QR code, then sign in with Gmail to log into your TV automatically.</p>
+    <label for="pairCodeInput">6-DIGIT TV CODE</label>
+    <input id="pairCodeInput" class="code-input" type="tel" maxlength="6" placeholder="000000" autocomplete="off" />
     <button id="loginBtn" class="btn" onclick="startGoogleLogin()">Continue with Google (Gmail)</button>
     <div id="statusBox" class="status"></div>
   </div>
@@ -90,10 +115,15 @@
     const sessionId = params.get("session");
     const statusBox = document.getElementById("statusBox");
     const loginBtn = document.getElementById("loginBtn");
+    const codeInput = document.getElementById("pairCodeInput");
 
     function setStatus(msg, cls) {
       statusBox.className = "status " + cls;
       statusBox.textContent = msg;
+    }
+
+    function cleanCode() {
+      return (codeInput.value || "").replace(/\s+/g, "").trim();
     }
 
     if (!sessionId) {
@@ -101,7 +131,22 @@
       setStatus("Invalid or missing TV login session. Please scan the QR code again from VerseStream.", "err");
     }
 
-    async function completeSession(result) {
+    async function verifyPairCode(enteredCode) {
+      const docUrl =
+        "https://firestore.googleapis.com/v1/projects/versestream-1226d/databases/(default)/documents/tv_login_sessions/" +
+        encodeURIComponent(sessionId);
+      const resp = await fetch(docUrl);
+      if (!resp.ok) {
+        throw new Error("TV session expired or not found. Please tap 'New QR & Code' on TV.");
+      }
+      const data = await resp.json();
+      const serverCode = data && data.fields && data.fields.pairCode && data.fields.pairCode.stringValue;
+      if (!serverCode || serverCode !== enteredCode) {
+        throw new Error("Incorrect 6-digit TV Code. Please check the code shown on your TV screen.");
+      }
+    }
+
+    async function completeSession(result, enteredCode) {
       const user = result.user;
       const cred = firebase.auth.GoogleAuthProvider.credentialFromResult(result);
       const idToken = cred && cred.idToken;
@@ -118,6 +163,7 @@
         body: JSON.stringify({
           fields: {
             status: { stringValue: "authenticated" },
+            pairCode: { stringValue: enteredCode },
             idToken: { stringValue: idToken },
             email: { stringValue: (user && user.email) || "" },
             displayName: { stringValue: (user && user.displayName) || "" }
@@ -136,31 +182,48 @@
     }
 
     firebase.auth().getRedirectResult().then((result) => {
-      if (result && result.user && sessionId) {
-        completeSession(result).catch((e) => setStatus(e.message, "err"));
+      const savedCode = sessionStorage.getItem("vs_pair_code_" + sessionId);
+      if (result && result.user && sessionId && savedCode) {
+        codeInput.value = savedCode;
+        completeSession(result, savedCode).catch((e) => setStatus(e.message, "err"));
       }
     }).catch(() => {});
 
     async function startGoogleLogin() {
       if (!sessionId) return;
+      const enteredCode = cleanCode();
+      if (!/^\d{6}$/.test(enteredCode)) {
+        setStatus("Please enter the exact 6-digit TV Code shown on your TV screen.", "err");
+        return;
+      }
       loginBtn.disabled = true;
+      setStatus("Verifying TV Code...", "info");
+      try {
+        await verifyPairCode(enteredCode);
+      } catch (e) {
+        loginBtn.disabled = false;
+        setStatus(e.message || "Invalid TV Code.", "err");
+        return;
+      }
+
+      sessionStorage.setItem("vs_pair_code_" + sessionId, enteredCode);
       setStatus("Opening Google sign-in...", "info");
       const provider = new firebase.auth.GoogleAuthProvider();
       provider.setCustomParameters({ prompt: "select_account" });
       try {
         const result = await firebase.auth().signInWithPopup(provider);
-        await completeSession(result);
+        await completeSession(result, enteredCode);
       } catch (err) {
-        if (err && (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment")) {
-          await firebase.auth().signInWithRedirect(provider);
-          return;
-        }
         if (err && err.code === "auth/unauthorized-domain") {
           loginBtn.disabled = false;
           setStatus(
             "Domain not authorized in Firebase yet: open Firebase Console -> Authentication -> Settings -> Authorized domains and add 'versestreamapp.com'.",
             "err"
           );
+          return;
+        }
+        if (err && (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment")) {
+          await firebase.auth().signInWithRedirect(provider);
           return;
         }
         loginBtn.disabled = false;
@@ -170,4 +233,3 @@
   </script>
 </body>
 </html>
-

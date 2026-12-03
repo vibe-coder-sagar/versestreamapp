@@ -18,9 +18,9 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 78)
+## 📲 APK Downloads & Builds (v2.0 — Build 79)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 78`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 79`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
 
 | Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,11 +30,11 @@ Download the latest stable **VerseStream v2.0** (`versionCode: 78`) APK release 
 | 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **53.0 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
 | 🖥️ **Emulator x86** | 32-bit PC Emulators | **52.9 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
 
-### 🆕 What's New in v2.0 (Build 78)
-- 🎮 **Clean TV Player Focus & Remote Control:** Player control buttons now keep crisp white text/icons with a yellow `#FFD600` focus border only (no dark fill), plus full **OK / Enter** D-pad tab & card navigation in MultiMedia.
-- 🏠 **MoviesHunt Default & Faster LiveTV:** Enforced **MoviesHunt** as default home provider across Mobile, Android TV & Emulators, and faster **LiveTV** (`JioTV` India & India 2) loading with placeholder filtering.
-- 🎬 **TV/Emulator Player Fix & Zero-Buffering 1080p:** Fixed TV player crash (`watch_together_player_overlay`), fixed 2–4s rebuffering loops, disabled QUIC stalls, and added fast `6s` dead-source auto-switching.
-- 👑 **Rupees-Only ₹99/mo Plan & TV QR Login:** Unified **₹99/mo** (`~~₹599~~`) Razorpay plan, real OTT icons, and TV/Emulator QR Google Login (`versionCode: 78`, `versionName: "2.0"`).
+### 🆕 What's New in v2.0 (Build 79)
+- 📱 **TV & Emulator QR + 6-Digit Pairing Code Login:** Generates a unique QR code and random **6-digit TV Code** on every TV/Emulator login screen; mobile web verifies the exact code before syncing Gmail login to the TV.
+- 📺 **Faster LiveTV Loading & TV Remote Control:** Added 10s per-provider timeout + placeholder filtering for `LiveTV` (`JioTV` India & India 2), plus **OK / Enter** D-pad tab & card navigation in MultiMedia.
+- 🎮 **Clean TV Player Focus & Zero-Buffering 1080p:** White text/icons with yellow `#FFD600` focus border only, fixed TV player crash (`watch_together_player_overlay`), fixed 2–4s rebuffering loops, and fast `6s` dead-source switching.
+- 🏠 **MoviesHunt Default & Rupees-Only ₹99/mo Plan:** Enforced **MoviesHunt** as default home provider across all devices and unified **₹99/mo** (`~~₹599~~`) Razorpay plan (`versionCode: 79`, `versionName: "2.0"`).
 
 ---
 
