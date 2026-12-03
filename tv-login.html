@@ -316,7 +316,7 @@
         await loadScript("https://cdn.jsdelivr.net/npm/firebase@10.14.1/firebase-auth-compat.js");
       }
       if (!firebase.apps || firebase.apps.length === 0) {
-        fireb ase.initializeApp(firebaseConfig);
+        firebase.initializeApp(firebaseConfig);
       }
       firebaseReady = true;
     }
