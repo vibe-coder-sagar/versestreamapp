@@ -1,5 +1,5 @@
 {
-  "versionCode": 75,
+  "versionCode": 76,
   "versionName": "2.0",
   "updateUrl": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk",
   "updateUrls": {
@@ -13,6 +13,6 @@
     "emulator-x86": "https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk",
     "universal": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 75) — Major Update:\n• Zero First-Launch Popups: Blocked Desi Repo & AllForU popups across setup and home\n• Preinstalled & Pinned Providers: AllOtt (Netflix, Prime Video, Hotstar, Disney+), MovieBox, PiratexPlay, AnimeVilla, AniVortex, WatchAnimeWorld, HindiDrama, SmartTube & MoviesHunt\n• MultiMedia Hub + Music: LiveTV (India/India 2), SmartTube, Dramas, Music (SimpMusic) & Games + Android TV/Emulator OkHttp LiveTV fix\n• Smooth Buffer-Free 1080p Playback: Faster startup, smart auto-skip source switching, Hindi audio default & Dynamic Range Compressor\n• VerseStream Premium: Real OTT brand icons, India (₹599 -> ₹99/mo Razorpay) & International ($100 -> $10/mo PayPal/Cards), Telegram Support (@viewverseofficial) & custom PNG Crown/Lock for >1080p",
+  "changelog": "VerseStream v2.0 (Build 76) — Major Update:\n• Zero-Buffering Smooth Playback: Fixed 2-4s rebuffering loops on high-speed connections, disabled QUIC stalls & added fast 6s dead-source auto-switching\n• LiveTV & TV Remote Fix: Resilient Cloudflare DoH + IPv4 DNS fallback for Android TV & Emulator LiveTV loading, plus D-pad safe SearchBar (keyboard opens only on OK/Enter)\n• TV & Emulator QR Google Login: Scan QR with mobile camera to sign in with Gmail & auto-sync to TV/Emulator\n• Zero First-Launch Popups & Preinstalled Pinned Providers (AllOtt, AnimeVilla, MovieBox, PiratexPlay, AniVortex, WatchAnimeWorld, HindiDrama, SmartTube, MoviesHunt)\n• VerseStream Premium: Real OTT icons, India (₹599 -> ₹99/mo Razorpay) & International ($100 -> $10/mo PayPal/Cards), Telegram Support & >1080p PNG Crown/Lock",
   "forceUpdate": true
 }
