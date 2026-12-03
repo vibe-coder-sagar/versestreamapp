@@ -18,9 +18,9 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 76)
+## 📲 APK Downloads & Builds (v2.0 — Build 77)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 76`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 77`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
 
 | Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,12 +30,11 @@ Download the latest stable **VerseStream v2.0** (`versionCode: 76`) APK release 
 | 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **53.0 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
 | 🖥️ **Emulator x86** | 32-bit PC Emulators | **52.9 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
 
-### 🆕 What's New in v2.0 (Build 76)
-- ⚡ **Zero-Buffering Smooth 1080p Playback:** Fixed 2–4s rebuffering loops on high-speed connections (`setPrioritizeTimeOverSizeThresholds(true)`, `32–96 MB` buffer target), disabled QUIC stalls, and added fast `6s` connect / `12s` read timeouts for instant dead-source switching.
-- 📺 **LiveTV & TV Remote Fix:** Added resilient Cloudflare DoH + IPv4 DNS fallback + auto-retry so **LiveTV** (`India` & `India 2`) loads & plays on Android TV & Emulators, plus a D-pad safe **MultiMedia** SearchBar (keyboard opens only on OK/Enter).
-- 📱 **TV & Emulator QR Google Login:** Scan the QR code on Android TV or Emulator with your phone to sign in with Gmail and automatically sync your account.
-- 🛡️ **Zero Popups & Pinned Providers:** Blocked `Desi Repo` & `AllForU` popups from first launch; preinstalled & pinned **AllOtt** (`Netflix`, `Prime Video`, `Hotstar`, `Disney+`), **MovieBox**, **PiratexPlay**, **AnimeVilla**, **AniVortex**, **WatchAnimeWorld**, **HindiDrama**, **SmartTube**, and **MoviesHunt**.
-- 👑 **VerseStream Premium & PayPal Support:** Real OTT brand icons, India (**~~₹599~~ Only ₹99/mo** Razorpay) & International (**~~$100~~ Only $10/mo** PayPal & Cards), Telegram Support (`@viewverseofficial`), and custom PNG Crown & Lock icons for `>1080p`/`4K` (`versionCode: 76`, `versionName: "2.0"`).
+### 🆕 What's New in v2.0 (Build 77)
+- 🎬 **Fixed Android TV & Emulator Player Crash:** Added missing `watch_together_player_overlay` to the TV player layout (`fragment_player_tv.xml`) so playback launches cleanly across Mobile, Android TV, and Emulators.
+- 🎮 **TV Remote D-Pad Fix:** Fixed **OK / Enter** tab switching (`LiveTV`, `SmartTube`, `Dramas`, `Music`, `Games`), channel/poster selection, and D-pad safe SearchBar (keyboard opens only on OK/Enter).
+- ⚡ **Zero-Buffering Smooth 1080p Playback:** Fixed 2–4s rebuffering loops, disabled QUIC stalls, and added fast `6s` connect / `12s` read timeouts for instant dead-source switching.
+- 📺 **LiveTV & TV QR Login:** Resilient Cloudflare DoH + IPv4 DNS fallback for LiveTV (`India` & `India 2`), TV/Emulator QR Google Login (`tv-login.html`), and unified **₹99/mo** (`~~₹599~~`) Rupees-only Premium plan (`versionCode: 77`, `versionName: "2.0"`).
 
 ---
 
