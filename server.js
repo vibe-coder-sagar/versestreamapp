@@ -6,6 +6,15 @@ const PORT = Number(process.env.PORT) || 3000;
 const HOST = '0.0.0.0';
 const ROOT = path.resolve(__dirname);
 
+// In-memory short-lived relay for TV/Emulator QR + 6-char Pairing Code login (90s TTL)
+const tvSessions = new Map();
+function pruneTvSessions() {
+  const now = Date.now();
+  for (const [k, v] of tvSessions.entries()) {
+    if (now - v.createdAt > 90000) tvSessions.delete(k);
+  }
+}
+
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -55,6 +64,79 @@ function resolveFilePath(urlPath) {
 }
 
 const server = http.createServer((req, res) => {
+  const reqUrl = req.url || '/';
+  const cleanPathname = reqUrl.split('?')[0];
+
+  if (cleanPathname === '/api/tv-session') {
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    res.setHeader('Cache-Control', 'no-store');
+
+    if (req.method === 'OPTIONS') {
+      res.writeHead(204);
+      res.end();
+      return;
+    }
+
+    pruneTvSessions();
+
+    if (req.method === 'POST') {
+      let raw = '';
+      req.on('data', (chunk) => {
+        raw += chunk;
+        if (raw.length > 32768) req.destroy();
+      });
+      req.on('end', () => {
+        try {
+          const data = JSON.parse(raw || '{}');
+          const sessionId = String(data.sessionId || '').trim();
+          const pairCode = String(data.pairCode || '').trim().toUpperCase();
+          const idToken = String(data.idToken || '').trim();
+          if (!sessionId || !pairCode || !idToken) {
+            res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+            res.end(JSON.stringify({ error: 'Missing sessionId, pairCode, or idToken' }));
+            return;
+          }
+          tvSessions.set(sessionId, {
+            pairCode,
+            idToken,
+            email: String(data.email || ''),
+            displayName: String(data.displayName || ''),
+            createdAt: Date.now(),
+          });
+          res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({ status: 'ok' }));
+        } catch {
+          res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({ error: 'Invalid JSON' }));
+        }
+      });
+      return;
+    }
+
+    if (req.method === 'GET') {
+      const parsed = new URL(reqUrl, 'http://localhost');
+      const sessionId = (parsed.searchParams.get('session') || '').trim();
+      const code = (parsed.searchParams.get('code') || '').trim().toUpperCase();
+      const entry = tvSessions.get(sessionId);
+      if (!entry || !code || entry.pairCode !== code) {
+        res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+        res.end(JSON.stringify({ status: 'pending' }));
+        return;
+      }
+      tvSessions.delete(sessionId);
+      res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify({
+        status: 'authenticated',
+        idToken: entry.idToken,
+        email: entry.email,
+        displayName: entry.displayName,
+      }));
+      return;
+    }
+  }
+
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Method Not Allowed');

@@ -1,5 +1,5 @@
 {
-  "versionCode": 79,
+  "versionCode": 80,
   "versionName": "2.0",
   "updateUrl": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk",
   "updateUrls": {
@@ -13,6 +13,6 @@
     "emulator-x86": "https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk",
     "universal": "https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 79) — Major Update:\n• TV & Emulator QR + 6-Digit Pairing Code Login: Each TV generates a unique QR code and random 6-digit Pairing Code that must match on mobile web before Gmail sign-in syncs\n• Faster LiveTV (JioTV India & India 2) loading with 10s timeout & placeholder filtering\n• Clean TV Player Focus Border (no dark fill), MoviesHunt Default Provider & Rupees-Only ₹99/mo Plan",
+  "changelog": "VerseStream v2.0 (Build 80) — Major Update:\n• Working TV & Emulator QR + Alphanumeric Code Login: Mixed 6-character code (e.g. XD6H2Z) with 60-second live countdown & auto-refresh, powered by /api/tv-session relay (zero Firestore 403 errors)\n• Clean TV Player Focus Border, MoviesHunt Default Provider & Rupees-Only ₹99/mo Plan\n• Zero-Buffering 1080p Playback, Fast Dead-Source Switching & LiveTV 10s Timeout",
   "forceUpdate": true
 }
