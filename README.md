@@ -18,22 +18,24 @@
 
 ---
 
-## 📲 APK Downloads & Builds (v2.0 — Build 74)
+## 📲 APK Downloads & Builds (v2.0 — Build 75)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 74`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
+Download the latest stable **VerseStream v2.0** (`versionCode: 75`) APK release directly from our official portal or [GitHub Releases](https://github.com/vibe-coder-sagar/versestreamapp/releases/tag/v2.0):
 
 | Package Variant | Architecture / Target | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
-| 🌟 **Universal APK** *(Recommended)* | All Android Phones & TVs | **95.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.V2.0.apk) |
-| ⚡ **64-bit ARM** | `arm64-v8a` (Modern Devices) | **52.3 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-arm64-v8a-release.V2.0.apk) |
-| 📱 **32-bit ARM** | `armeabi-v7a` (Legacy & 32-bit TVs) | **50.7 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-armeabi-v7a-release.V2.0.apk) |
-| 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **52.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
-| 🖥️ **Emulator x86** | 32-bit PC Emulators | **52.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
+| 🌟 **Universal APK** *(Recommended)* | All Android Phones & TVs | **95.4 MB** | [⬇️ Website](https://versestreamapp.com/downloads/universal/VerseStream%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.V2.0.apk) |
+| ⚡ **64-bit ARM** | `arm64-v8a` (Modern Devices) | **52.5 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-arm64-v8a-release.V2.0.apk) |
+| 📱 **32-bit ARM** | `armeabi-v7a` (Legacy & 32-bit TVs) | **50.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-armeabi-v7a-release.V2.0.apk) |
+| 💻 **Emulator x86_64** | 64-bit PC / Mac Emulators | **53.0 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86_64-release.V2.0.apk) |
+| 🖥️ **Emulator x86** | 32-bit PC Emulators | **52.9 MB** | [⬇️ Website](https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V2.0.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream-x86-release.V2.0.apk) |
 
-### 🆕 What's New in v2.0 (Build 74)
-- 🧩 **Curated Repositories & Fresh Providers:** Cleaned default repos (`Desi`, `AllForU`, `Ayu-CloudStream-Games`) with **MoviesHunt** as default home provider, plus **Download All** & WhatsApp-style **Long-Press Multi-Select** inside repositories.
-- 📺 **New MultiMedia Tab:** Redesigned with **LiveTV** (`JioTV` India & India 2), **SmartTube**, **Dramas** (`WatchDrama`), and **Games** (21 classic games on a single page) — each with its own dedicated top search bar.
-- 🛡️ **Zero External Popups & Faster Playback:** Suppressed third-party repo popups, enabled **Hindi Audio** & **1080p** default playback, fast error auto-skip, and **Dynamic Range Compressor** enabled out-of-the-box (`versionCode: 74`, `versionName: "2.0"`).
+### 🆕 What's New in v2.0 (Build 75)
+- 🛡️ **Zero First-Launch & In-App Popups:** Blocked external repo popups (`Desi Repo` & `AllForU`) during first-time setup and throughout the app.
+- 📌 **Preinstalled & Pinned Providers:** Preloaded **AllOtt** (`Netflix`, `Prime Video`, `Hotstar`, `Disney+`), **MovieBox**, **PiratexPlay**, **AnimeVilla**, **AniVortex**, **WatchAnimeWorld**, **HindiDrama**, **SmartTube**, and **MoviesHunt** pinned by default.
+- 📺 **MultiMedia Hub + Music:** LiveTV (`India` & `India 2`), `SmartTube`, `Dramas`, `Music` (`SimpMusic`), and `Games` tabs with Android TV & Emulator **OkHttp LiveTV playback fix**.
+- ⚡ **Smooth Buffer-Free 1080p Playback:** Faster stream startup, smart auto-skip source switching, **Hindi Audio** default across all providers, **1080p** default, and **Dynamic Range Compressor** enabled out-of-the-box.
+- 👑 **VerseStream Premium & PayPal Support:** Real OTT brand icons, India (**~~₹599~~ Only ₹99/mo** Razorpay) & International (**~~$100~~ Only $10/mo** PayPal & Cards), Telegram Support (`@viewverseofficial`), glowing animated Go-Premium CTA, and custom PNG Crown & Lock icons for `>1080p`/`4K` sources & tracks (`versionCode: 75`, `versionName: "2.0"`).
 
 ---
 
