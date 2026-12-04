@@ -3,65 +3,27 @@
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  <!-- Official Homepage & Web Hub -->
+  <!-- Official Homepage -->
   <url>
     <loc>https://versestreamapp.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- Official Direct APK Downloads for Google Search Indexing -->
+  <!-- Official Universal APK Download -->
   <url>
-    <loc>https://versestreamapp.com/downloads/universal/VerseStream%20V1.1.apk</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://versestreamapp.com/downloads/arm64/VerseStream-arm64-v8a-release%20V1.1.apk</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://versestreamapp.com/downloads/arm32/VerseStream-armeabi-v7a-release%20V1.1.apk</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://versestreamapp.com/downloads/emulator-x86_64/VerseStream-x86_64-release%20V1.1.apk</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://versestreamapp.com/downloads/emulator-x86/VerseStream-x86-release%20V1.1.apk</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
   </url>
 
   <!-- App Update Channel -->
   <url>
     <loc>https://versestreamapp.com/update.json</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.70</priority>
-  </url>
-
-  <!-- Legal & Compliance Documentation -->
-  <url>
-    <loc>https://versestreamapp.com/privacy-policy.html</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.60</priority>
-  </url>
-  <url>
-    <loc>https://versestreamapp.com/terms-of-use.html</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.60</priority>
   </url>
 </urlset>
