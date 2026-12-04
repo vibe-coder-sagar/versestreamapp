@@ -474,7 +474,7 @@ footer a:hover{color:var(--tx)}
           <div class="phone">
             <div class="scr">
               <img src="assets/app-screenshots/home_screen.jpg" alt="VerseStream Home UI" width="360" height="800">
-              <video id="heroVid" muted playsinline loop preload="none" poster="assets/app-screenshots/home_screen.jpg"></video>
+              <video id="heroVid" src="assets/videos/hero-preview.mp4" autoplay muted playsinline loop preload="auto" poster="assets/app-screenshots/home_screen.jpg"></video>
               <div class="island"></div>
             </div>
           </div>
@@ -512,13 +512,13 @@ footer a:hover{color:var(--tx)}
     <p class="lead">Preview the all-new VerseStream UI, Multi-Server Search, Live TV, Music Hub, and 20+ streaming servers.</p>
   </div>
   <div class="video reveal">
-    <video data-tour muted playsinline loop preload="none" poster="assets/app-screenshots/home_screen.jpg" hidden></video>
+    <video data-tour src="assets/videos/tour.mp4" autoplay muted playsinline loop preload="auto" poster="assets/app-screenshots/home_screen.jpg"></video>
     <div class="phones">
       <div class="mini"><div><img src="assets/app-screenshots/sources_screen.jpg" alt="VerseStream Search UI"></div></div>
       <div class="mini c"><div><img id="tourCenterImg" src="assets/app-screenshots/home_screen.jpg" alt="VerseStream Center Screen"></div></div>
       <div class="mini"><div><img src="assets/app-screenshots/livetv_screen.jpg" alt="VerseStream Live TV UI"></div></div>
     </div>
-    <div class="pbtn" title="Play App Tour Video"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#000"/></svg></div>
+    <div class="pbtn" hidden title="Play App Tour Video"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#000"/></svg></div>
   </div>
   <div class="chapters">
     <button class="on">01 · Instant Seek</button>
@@ -771,18 +771,22 @@ const setTourFeature=i=>{
   if(tourDesc)tourDesc.textContent=f.desc;
   document.querySelectorAll('.chapters button').forEach((x,j)=>x.classList.toggle('on',i===j));
 };
+const tourPbtn=document.querySelector('.pbtn');
 const playTour=()=>{
   if(!vid.src) vid.src='assets/videos/tour.mp4';
   vid.muted=true;vid.defaultMuted=true;vid.volume=0;
   vid.hidden=false;
-  vid.play().catch(()=>{vid.hidden=true});
+  const p=vid.play();
+  if(p&&typeof p.then==='function'){
+    p.then(()=>{if(tourPbtn)tourPbtn.hidden=true;}).catch(()=>{if(tourPbtn)tourPbtn.hidden=false;});
+  }
 };
-document.querySelector('.pbtn').onclick=playTour;
-matchMedia('(prefers-reduced-motion: reduce)').matches||new IntersectionObserver((es,o)=>{
-  if(es[0].isIntersecting){playTour();o.disconnect();}
-},{threshold:.45}).observe(vid.parentElement);
-vid.onplaying=()=>document.querySelector('.pbtn').hidden=true;
-vid.onerror=()=>{vid.hidden=true};
+if(tourPbtn)tourPbtn.onclick=playTour;
+new IntersectionObserver(es=>{
+  if(es[0].isIntersecting){playTour();}
+},{threshold:.1}).observe(vid.parentElement);
+vid.onplaying=()=>{if(tourPbtn)tourPbtn.hidden=true;};
+vid.onerror=()=>{vid.hidden=true;if(tourPbtn)tourPbtn.hidden=true;};
 vid.ontimeupdate=()=>{
   let i=CH.findLastIndex(t=>vid.currentTime>=t);
   if(i<0)i=0;
@@ -797,14 +801,15 @@ document.querySelectorAll('.chapters button').forEach((b,i)=>b.addEventListener(
 }));
 
 // Hero phone loop video (sound strictly muted)
-addEventListener('load',()=>{
+const initHeroVid=()=>{
   const v=document.getElementById('heroVid');
-  if(!v||matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData)return;
+  if(!v)return;
   v.muted=true;v.defaultMuted=true;v.volume=0;
-  v.src='assets/videos/hero-preview.mp4';
   v.onerror=()=>v.remove();
   v.play().catch(()=>{});
-});
+};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initHeroVid);
+else initHeroVid();
 
 // Mobile sticky bottom dock
 const rig=document.getElementById('rig');
