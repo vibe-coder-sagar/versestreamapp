@@ -1,10 +1,10 @@
 {
-  "versionCode": 86,
+  "versionCode": 87,
   "versionName": "2.0",
-  "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=86",
+  "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=87",
   "updateUrls": {
-    "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=86"
+    "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=87"
   },
-  "changelog": "VerseStream v2.0 (Build 86) — All-Device Universal Compatibility (ARM64 + ARM32 + x86_64 + x86):\n• Full support for modern 64-bit-only phones (OriginOS 6 / Android 15-16 / Dimensity / Snapdragon), older 32-bit phones, Android TV, Firestick & PC Emulators\n• Optional camera/microphone/telephony manifest features so every TV & Emulator installs cleanly\n• 2.1s OTT cinematic launch animation, instant Guest/Google auto-profile login & smooth Home scrolling",
+  "changelog": "VerseStream v2.0 (Build 87) — Zero-Lag TV Startup, 0ms Popup Block & Search/Premium Polish:\n• Auto-detects Phone, Android TV/Firestick & PC Emulator on first launch and skips setup screen (zero TV startup hang/crash)\n• 0ms WindowManager popup blocker prevents external plugin popups from flashing on any device\n• TV/Emulator Premium screen defaults D-pad focus to New QR & Code, Down -> Continue with Google, Left -> Back (Telegram button skipped)\n• Fixed Mobile suggestion tap & TV D-pad Up/Down + OK search suggestion selection",
   "forceUpdate": true
 }
