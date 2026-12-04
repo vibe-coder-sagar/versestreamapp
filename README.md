@@ -26,6 +26,9 @@ Download the latest stable **VerseStream v2.0** (`versionCode: 85`) single Unive
 | :--- | :--- | :--- | :--- | :--- |
 | 🌟 **Universal APK** (`VerseStream.apk`) | All Android Phones, TVs & Emulators | **76.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.apk) |
 
+> 📺 **Android TV / Fire TV Stick Instant Download (via Downloader by AFTVnews):**  
+> Open **Downloader by AFTVnews** on your TV, enter **`versestreamapp.com/apk`**, and press **Go** — it automatically downloads the latest version of `VerseStream.apk` directly!
+
 ### 🆕 What's New in v2.0 (Build 85)
 - ✨ **Cinematic OTT Launch Animation (2.3s):** Custom coral-to-amber VerseStream logo opening animation with glowing aura, light sweep, wordmark reveal & smooth zoom-in transition into the app.
 - 👤 **Instant Auto-Profile Login:** No more "Select an Account" prompt on every launch — automatically opens your **VerseStream** guest profile when not signed in, or your **Google account profile** when signed in.

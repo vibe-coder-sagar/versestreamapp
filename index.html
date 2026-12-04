@@ -355,6 +355,11 @@ nav .btn{height:40px;padding:0 18px;font-size:14px;border-radius:11px}
 .ui-tv span{width:58px;height:40px;border-radius:8px;background:#ffffff10}
 .ui-tv span.on{background:url(assets/logo.png) center/cover;box-shadow:0 0 0 2px #fff;transform:scale(1.12)}
 .code{display:inline-block;margin-top:10px;font-family:ui-monospace,Menlo,monospace;background:#ffffff0c;border:1px solid var(--line2);padding:4px 10px;border-radius:8px;font-size:14px;color:var(--tx)}
+.code-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.code-row .code{margin-top:0;font-size:13px;font-weight:600;border-color:#FF6B3566;background:#FF6B3514}
+.copy-btn{cursor:pointer;border:1px solid #ffffff26;background:var(--grad);color:#fff;font-weight:700;font-size:12px;padding:6px 12px;border-radius:8px;display:inline-flex;align-items:center;gap:5px;transition:transform .2s,filter .2s,background .2s}
+.copy-btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.copy-btn.copied{background:#10b981;border-color:#10b981}
 
 /* Privacy & DMCA Safe Harbor */
 .priv{background:linear-gradient(180deg,var(--bg),#140a0e 30%,#140a0e 70%,var(--bg))}
@@ -717,9 +722,9 @@ footer a:hover{color:var(--tx)}
   <div class="step-dots" data-for="phone"><i class="on"></i><i></i><i></i><i></i></div>
 
   <div class="steps" data-panel="tv" hidden>
-    <div class="step"><span class="n">01</span><h4>Install Downloader</h4><p>Search for “Downloader” in your TV's Play Store / Amazon Store and install it.</p><div class="shot"><div class="ui"><div class="ui-card"><div class="ui-search">Downloader</div><div class="ui-dl" style="margin-top:8px"><span class="ui-ic" style="background:#FF8A00">↓</span><div><b>Downloader</b><small>AFTVnews</small></div><span class="ui-btn">Get</span></div></div></div></div></div>
-    <div class="step"><span class="n">02</span><h4>Enter the URL</h4><p>Open Downloader and enter our official link:</p><span class="code">versestreamapp.com</span></div>
-    <div class="step"><span class="n">03</span><h4>Allow &amp; install</h4><p>Allow Downloader to install apps when prompted, then press Install.</p><div class="shot"><div class="ui"><div class="ui-card"><b>Install unknown apps</b><div class="ui-row">Downloader<span class="ui-tg on"></span></div></div></div></div></div>
+    <div class="step"><span class="n">01</span><h4>Install Downloader</h4><p>Search for “Downloader by AFTVnews” in your TV's Play Store / Amazon Store and install it.</p><div class="shot"><div class="ui"><div class="ui-card"><div class="ui-search">Downloader by AFTVnews</div><div class="ui-dl" style="margin-top:8px"><span class="ui-ic" style="background:#FF8A00">D↓</span><div><b>Downloader</b><small>AFTVnews.com</small></div><span class="ui-btn">Install</span></div></div></div></div></div>
+    <div class="step"><span class="n">02</span><h4>Enter Direct Link</h4><p>Open Downloader, enter this link in the URL / Short Code box &amp; press Go — latest APK downloads instantly:</p><div class="code-row"><span class="code" id="tv-dl-code">versestreamapp.com/apk</span><button type="button" class="copy-btn no-popunder" onclick="copyTvDownloadLink(this)">Copy</button></div><div class="shot"><div class="ui"><div class="ui-card"><div style="display:flex;gap:6px;align-items:center"><div class="ui-search" style="flex:1;font-family:ui-monospace,monospace;font-size:10.5px">versestreamapp.com/apk</div><span class="ui-btn" style="background:#FF8A00">Go</span></div><div class="ui-dl" style="margin-top:8px"><span class="ui-ic">APK</span><div><b>VerseStream.apk</b><small>Auto-Latest v2.0 · Downloading...</small></div></div></div></div></div></div>
+    <div class="step"><span class="n">03</span><h4>Allow &amp; install</h4><p>Allow Downloader to install unknown apps when prompted, then press Install.</p><div class="shot"><div class="ui"><div class="ui-card"><b>Install unknown apps</b><div class="ui-row">Downloader<span class="ui-tg on"></span></div></div></div></div></div>
     <div class="step"><span class="n">04</span><h4>Watch on TV</h4><p>Open VerseStream from your TV apps row. Navigate smoothly with your remote.</p><div class="shot"><div class="ui"><div class="ui-tv"><span class="on"></span><span></span><span></span><span></span></div></div></div></div>
   </div>
   <div class="step-dots" data-for="tv" hidden><i class="on"></i><i></i><i></i><i></i></div>
@@ -899,6 +904,41 @@ const dio=new IntersectionObserver(es=>{
   document.body.classList.toggle('docked',on);
 },{threshold:0});
 [heroCta,document.querySelector('.final'),document.querySelector('footer')].forEach(el=>el&&dio.observe(el));
+
+// Copy TV Downloader Direct Link helper
+function copyTvDownloadLink(btn) {
+  const linkText = 'versestreamapp.com/apk';
+  const markCopied = () => {
+    if (!btn) return;
+    const orig = btn.dataset.orig || btn.textContent;
+    btn.dataset.orig = orig;
+    btn.textContent = 'Copied ✓';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = orig;
+      btn.classList.remove('copied');
+    }, 2200);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(linkText).then(markCopied).catch(() => {
+      const ta = document.createElement('textarea');
+      ta.value = linkText;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      markCopied();
+    });
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = linkText;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    markCopied();
+  }
+}
 
 // Mobile step carousel dots
 document.querySelectorAll('.steps').forEach(row=>{

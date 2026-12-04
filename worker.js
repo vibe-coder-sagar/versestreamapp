@@ -1,9 +1,28 @@
 const GITHUB_RAW_BASE =
   'https://github.com/vibe-coder-sagar/versestreamapp/raw/main';
+const GITHUB_LATEST_APK =
+  'https://github.com/vibe-coder-sagar/versestreamapp/releases/latest/download/VerseStream.apk';
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const cleanPath = url.pathname.replace(/\/+$/, '');
+
+    // Direct TV Downloader & universal short links — always redirect to latest release APK
+    if (cleanPath === '/apk' || cleanPath === '/tv') {
+      if (ctx && typeof ctx.waitUntil === 'function') {
+        ctx.waitUntil(
+          fetch('https://countapi.mileshilliard.com/api/v1/hit/versestream_v1_universal').catch(() => {})
+        );
+      }
+      return new Response(null, {
+        status: 302,
+        headers: {
+          Location: GITHUB_LATEST_APK,
+          'Cache-Control': 'no-store, no-cache, must-revalidate',
+        },
+      });
+    }
 
     // Redirect APK downloads to GitHub's Fastly CDN so Cloudflare's 25 MiB asset limit is bypassed
     if (url.pathname.startsWith('/downloads/') && url.pathname.endsWith('.apk')) {

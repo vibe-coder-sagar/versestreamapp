@@ -65,7 +65,16 @@ function resolveFilePath(urlPath) {
 
 const server = http.createServer((req, res) => {
   const reqUrl = req.url || '/';
-  const cleanPathname = reqUrl.split('?')[0];
+  const cleanPathname = reqUrl.split('?')[0].replace(/\/+$/, '') || '/';
+
+  if (cleanPathname === '/apk' || cleanPathname === '/tv') {
+    res.writeHead(302, {
+      Location: 'https://github.com/vibe-coder-sagar/versestreamapp/releases/latest/download/VerseStream.apk',
+      'Cache-Control': 'no-store, no-cache, must-revalidate',
+    });
+    res.end();
+    return;
+  }
 
   if (cleanPathname === '/api/tv-session') {
     res.setHeader('Access-Control-Allow-Origin', '*');
