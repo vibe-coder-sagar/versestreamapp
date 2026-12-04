@@ -18,20 +18,44 @@
 
 ---
 
-## 📲 APK Download (v2.0 — Build 84)
+## 📲 APK Download (v2.0 — Build 85)
 
-Download the latest stable **VerseStream v2.0** (`versionCode: 84`) single Universal APK compatible with Android Phones, Android TV, Fire TV, and Emulators:
+Download the latest stable **VerseStream v2.0** (`versionCode: 85`) single Universal APK compatible with Android Phones, Android TV, Fire TV, and Emulators:
 
 | Package | Target Devices | APK Size | Website Download | GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
 | 🌟 **Universal APK** (`VerseStream.apk`) | All Android Phones, TVs & Emulators | **76.8 MB** | [⬇️ Website](https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.apk) |
 
-### 🆕 What's New in v2.0 (Build 84)
+### 🆕 What's New in v2.0 (Build 85)
+- ✨ **Cinematic OTT Launch Animation (2.3s):** Custom coral-to-amber VerseStream logo opening animation with glowing aura, light sweep, wordmark reveal & smooth zoom-in transition into the app.
+- 👤 **Instant Auto-Profile Login:** No more "Select an Account" prompt on every launch — automatically opens your **VerseStream** guest profile when not signed in, or your **Google account profile** when signed in.
 - 📦 **Single Universal APK (`76.8 MB`):** Compatible with Mobile (`armeabi-v7a` / 64-bit ARM), Android TV, Fire TV, and 32/64-bit Emulators (`x86`, `x86_64`) in one stable build.
 - 📺 **16:9 TV & Emulator Premium Screen:** Wide 2-column layout tailored for TV screens with QR + 6-char TV Code + Google Sign-In only (Email/Password inputs hidden on TV/Emulator).
 - 🎮 **Smoother TV Remote D-Pad & Instant English Setup:** Stable Compose keys for lag-free TV D-pad navigation, plus skips the language picker on first launch (defaults to English, straight to Layout Selection).
-- 📱 **TV & Emulator QR + 6-Char Alphanumeric Code Login:** Generates a unique QR code + mixed letters/numbers TV Code (e.g. `XD6H2Z`) with a 60-second countdown & auto-refresh, synced via `/api/tv-session`.
-- 🎬 **Smooth Zero-Buffering 1080p Playback & TV Remote Control:** Clean yellow focus border on TV player controls, **OK / Enter** D-pad navigation in MultiMedia (`LiveTV`, `SmartTube`, `Dramas`, `Music`, `Games`), **MoviesHunt** default home provider, and unified **₹99/mo** (`~~₹599~~`) Premium plan (`versionCode: 82`, `versionName: "2.0"`).
+- 🎬 **Smooth Zero-Buffering 1080p Playback & TV Remote Control:** Clean yellow focus border on TV player controls, **OK / Enter** D-pad navigation in MultiMedia (`LiveTV`, `SmartTube`, `Dramas`, `Music`, `Games`), **MoviesHunt** default home provider, and unified **₹99/mo** (`~~₹599~~`) Premium plan (`versionCode: 85`, `versionName: "2.0"`).
+
+---
+
+## 🎥 App Preview & Walkthrough Videos
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><b>VerseStream App Hero Preview</b></td>
+      <td align="center"><b>Full App Walkthrough Tour</b></td>
+    </tr>
+    <tr>
+      <td align="center">
+        <video src="https://versestreamapp.com/assets/videos/hero-preview.mp4" controls width="360"></video><br/>
+        <a href="assets/videos/hero-preview.mp4">▶️ Watch Hero Preview (MP4)</a>
+      </td>
+      <td align="center">
+        <video src="https://versestreamapp.com/assets/videos/tour.mp4" controls width="360"></video><br/>
+        <a href="assets/videos/tour.mp4">▶️ Watch App Tour (MP4)</a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 

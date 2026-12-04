@@ -1,10 +1,10 @@
 {
-  "versionCode": 84,
+  "versionCode": 85,
   "versionName": "2.0",
   "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk",
   "updateUrls": {
     "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk"
   },
-  "changelog": "VerseStream v2.0 (Build 84) — Universal Mobile, TV & Emulator Build (76.8 MB):\n• Compatible with Mobile (ARM), Android TV, Fire TV & 32/64-bit Emulators in one VerseStream.apk (76.8 MB)\n• 16:9 TV & Emulator Premium Screen (QR + 6-Char TV Code + Google Sign-In only; Email/Password hidden on TV/Emulator)\n• Smoother TV Remote D-Pad Navigation & Instant English Setup (skips language picker)\n• Zero-Buffering 1080p Playback, Fast Source Switching & MoviesHunt Default Provider",
+  "changelog": "VerseStream v2.0 (Build 85) — OTT Launch Animation & Auto-Profile Login:\n• New 2.3s cinematic OTT launch intro modeled after VerseStream's coral-amber logo & dark cinema theme\n• Instant auto-profile startup: opens Guest (VerseStream) or your signed-in Google profile directly without asking every launch\n• Compatible with Mobile (ARM), Android TV, Fire TV & 32/64-bit Emulators in one VerseStream.apk\n• 16:9 TV & Emulator Premium Screen, smooth TV Remote D-Pad & Zero-Buffering 1080p Playback",
   "forceUpdate": true
 }
