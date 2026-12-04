@@ -27,7 +27,7 @@ Download the latest stable **VerseStream v2.0** (`versionCode: 86`) single Unive
 | 🌟 **Universal APK** (`VerseStream.apk`) | All Android Phones (ARM64 + ARM32), TVs & Emulators (`x86_64` + `x86`) | **91.4 MB** | [⬇️ Website](https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=86) | [⬇️ GitHub](https://github.com/vibe-coder-sagar/versestreamapp/releases/download/v2.0/VerseStream.apk) |
 
 > 📺 **Android TV / Fire TV Stick Instant Download (via Downloader by AFTVnews):**  
-> Open **Downloader by AFTVnews** on your TV, enter **`versestreamapp.com/apk`**, and press **Go** — it automatically downloads the latest version of `VerseStream.apk` directly!
+> Open **Downloader by AFTVnews** on your TV, enter Short Code **`8232505`** (or **`versestreamapp.com/apk`** / `http://aftv.news/8232505`), and press **Go** — it automatically downloads the latest version of `VerseStream.apk` directly!
 
 ### 🆕 What's New in v2.0 (Build 86)
 - 📱 **True All-Device Universal Compatibility (`91.4 MB`):** Includes all 4 Android CPU architectures (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`) + `minSdk 23` (Android 6.0 through Android 16 / OriginOS 6 / HyperOS / One UI) and zero mandatory hardware restrictions (`camera`, `microphone`, `telephony` optional) so every new 64-bit-only phone, older 32-bit phone, Android TV, Firestick, and PC Emulator installs cleanly.

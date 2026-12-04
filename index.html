@@ -355,6 +355,10 @@ nav .btn{height:40px;padding:0 18px;font-size:14px;border-radius:11px}
 .ui-tv span{width:58px;height:40px;border-radius:8px;background:#ffffff10}
 .ui-tv span.on{background:url(assets/logo.png) center/cover;box-shadow:0 0 0 2px #fff;transform:scale(1.12)}
 .code{display:inline-block;margin-top:10px;font-family:ui-monospace,Menlo,monospace;background:#ffffff0c;border:1px solid var(--line2);padding:4px 10px;border-radius:8px;font-size:14px;color:var(--tx)}
+.devices-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.dev-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:12px;background:#ffffff08;border:1px solid var(--line);color:var(--tx);font-size:12.5px;font-weight:600;transition:border-color .2s,background .2s,transform .2s;cursor:pointer}
+.dev-pill:hover{border-color:#FF6B3577;background:#FF6B3514;transform:translateY(-1px)}
+.dev-pill svg{width:16px;height:16px;color:var(--v1);flex-shrink:0}
 .code-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
 .code-row .code{margin-top:0;font-size:13px;font-weight:600;border-color:#FF6B3566;background:#FF6B3514}
 .copy-btn{cursor:pointer;border:1px solid #ffffff26;background:var(--grad);color:#fff;font-weight:700;font-size:12px;padding:6px 12px;border-radius:8px;display:inline-flex;align-items:center;gap:5px;transition:transform .2s,filter .2s,background .2s}
@@ -525,14 +529,28 @@ footer a:hover{color:var(--tx)}
         <a class="btn btn-p no-popunder" href="/downloads/VerseStream%20Apk/VerseStream.apk?v=86" download="VerseStream.apk" data-version="universal"
            onclick="handleApkDownload(event, '/downloads/VerseStream%20Apk/VerseStream.apk?v=86', 'VerseStream.apk', 'universal')">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
-          Download for Android
+          Download Now
         </a>
         <a class="btn btn-g" href="https://waveflix.online" target="_blank" rel="noopener noreferrer">Web Stream Hub</a>
       </div>
       <div class="meta">
         <span><i class="dot"></i>Live Verified Downloads: <strong class="live-count-pill" id="hero-total-downloads">0</strong></span>
-        <span>Android, TV &amp; Fire OS</span>
+        <span>All Android 6–16 Devices</span>
         <span>Free &amp; ₹99/mo Ad-Free</span>
+      </div>
+      <div class="devices-row" aria-label="Supported Platforms">
+        <a href="#install" class="dev-pill" onclick="selectInstallTab('phone')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          Mobile
+        </a>
+        <a href="#install" class="dev-pill" onclick="selectInstallTab('tv')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+          TV / Firestick
+        </a>
+        <a href="#install" class="dev-pill" onclick="selectInstallTab('pc')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+          Windows Emulator
+        </a>
       </div>
     </div>
 
@@ -724,7 +742,7 @@ footer a:hover{color:var(--tx)}
 
   <div class="steps" data-panel="tv" hidden>
     <div class="step"><span class="n">01</span><h4>Install Downloader</h4><p>Search for “Downloader by AFTVnews” in your TV's Play Store / Amazon Store and install it.</p><div class="shot"><div class="ui"><div class="ui-card"><div class="ui-search">Downloader by AFTVnews</div><div class="ui-dl" style="margin-top:8px"><span class="ui-ic" style="background:#FF8A00">D↓</span><div><b>Downloader</b><small>AFTVnews.com</small></div><span class="ui-btn">Install</span></div></div></div></div></div>
-    <div class="step"><span class="n">02</span><h4>Enter Direct Link</h4><p>Open Downloader, enter this link in the URL / Short Code box &amp; press Go — latest APK downloads instantly:</p><div class="code-row"><span class="code" id="tv-dl-code">versestreamapp.com/apk</span><button type="button" class="copy-btn no-popunder" onclick="copyTvDownloadLink(this)">Copy</button></div><div class="shot"><div class="ui"><div class="ui-card"><div style="display:flex;gap:6px;align-items:center"><div class="ui-search" style="flex:1;font-family:ui-monospace,monospace;font-size:10.5px">versestreamapp.com/apk</div><span class="ui-btn" style="background:#FF8A00">Go</span></div><div class="ui-dl" style="margin-top:8px"><span class="ui-ic">APK</span><div><b>VerseStream.apk</b><small>Auto-Latest v2.0 · Downloading...</small></div></div></div></div></div></div>
+    <div class="step"><span class="n">02</span><h4>Enter Short Code or Link</h4><p>Open Downloader, enter our Short Code <strong style="color:#fff">8232505</strong> (or <code style="color:#FF8A00">versestreamapp.com/apk</code>) &amp; press Go:</p><div class="code-row"><span class="code" id="tv-dl-short" style="font-size:16px;letter-spacing:.08em;color:#fff">8232505</span><button type="button" class="copy-btn no-popunder" onclick="copyTvText('8232505', this)">Copy Code</button></div><div class="code-row" style="margin-top:6px"><span class="code" id="tv-dl-code" style="font-size:12px">versestreamapp.com/apk</span><button type="button" class="copy-btn no-popunder" style="background:#ffffff14;border-color:#ffffff26;font-size:11px;padding:5px 10px" onclick="copyTvText('versestreamapp.com/apk', this)">Copy Link</button></div><div class="shot"><div class="ui"><div class="ui-card"><div style="display:flex;gap:6px;align-items:center"><div class="ui-search" style="flex:1;font-family:ui-monospace,monospace;font-size:12px;font-weight:700">8232505</div><span class="ui-btn" style="background:#FF8A00">Go</span></div><div class="ui-dl" style="margin-top:8px"><span class="ui-ic">APK</span><div><b>VerseStream.apk</b><small>aftv.news/8232505 · Downloading...</small></div></div></div></div></div></div>
     <div class="step"><span class="n">03</span><h4>Allow &amp; install</h4><p>Allow Downloader to install unknown apps when prompted, then press Install.</p><div class="shot"><div class="ui"><div class="ui-card"><b>Install unknown apps</b><div class="ui-row">Downloader<span class="ui-tg on"></span></div></div></div></div></div>
     <div class="step"><span class="n">04</span><h4>Watch on TV</h4><p>Open VerseStream from your TV apps row. Navigate smoothly with your remote.</p><div class="shot"><div class="ui"><div class="ui-tv"><span class="on"></span><span></span><span></span><span></span></div></div></div></div>
   </div>
@@ -917,9 +935,14 @@ const dio=new IntersectionObserver(es=>{
 },{threshold:0});
 [heroCta,document.querySelector('.final'),document.querySelector('footer')].forEach(el=>el&&dio.observe(el));
 
-// Copy TV Downloader Direct Link helper
-function copyTvDownloadLink(btn) {
-  const linkText = 'versestreamapp.com/apk';
+// Switch install tab from hero device pills
+function selectInstallTab(panel) {
+  const btn = document.querySelector('.tabs button[data-t="' + panel + '"]');
+  if (btn) btn.click();
+}
+
+// Copy TV Downloader Short Code or Direct Link helper
+function copyTvText(textToCopy, btn) {
   const markCopied = () => {
     if (!btn) return;
     const orig = btn.dataset.orig || btn.textContent;
@@ -932,9 +955,9 @@ function copyTvDownloadLink(btn) {
     }, 2200);
   };
   if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(linkText).then(markCopied).catch(() => {
+    navigator.clipboard.writeText(textToCopy).then(markCopied).catch(() => {
       const ta = document.createElement('textarea');
-      ta.value = linkText;
+      ta.value = textToCopy;
       document.body.appendChild(ta);
       ta.select();
       try { document.execCommand('copy'); } catch (e) {}
@@ -943,7 +966,7 @@ function copyTvDownloadLink(btn) {
     });
   } else {
     const ta = document.createElement('textarea');
-    ta.value = linkText;
+    ta.value = textToCopy;
     document.body.appendChild(ta);
     ta.select();
     try { document.execCommand('copy'); } catch (e) {}
