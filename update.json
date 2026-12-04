@@ -1,10 +1,10 @@
 {
-  "versionCode": 87,
+  "versionCode": 88,
   "versionName": "2.0",
-  "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=87",
+  "updateUrl": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=88",
   "updateUrls": {
-    "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=87"
+    "universal": "https://versestreamapp.com/downloads/VerseStream%20Apk/VerseStream.apk?v=88"
   },
-  "changelog": "VerseStream v2.0 (Build 87) — Zero-Lag TV Startup, 0ms Popup Block & Search/Premium Polish:\n• Auto-detects Phone, Android TV/Firestick & PC Emulator on first launch and skips setup screen (zero TV startup hang/crash)\n• 0ms WindowManager popup blocker prevents external plugin popups from flashing on any device\n• TV/Emulator Premium screen defaults D-pad focus to New QR & Code, Down -> Continue with Google, Left -> Back (Telegram button skipped)\n• Fixed Mobile suggestion tap & TV D-pad Up/Down + OK search suggestion selection",
+  "changelog": "VerseStream v2.0 (Build 88) — Provider List Crash Fix, 0ms Popup Block & Zero-Lag TV Startup:\n• Fixed Provider List crash/restart (BottomSheetDialog works cleanly on all devices)\n• Safe 0ms plugin popup blocker (PluginManager & CommonActivity sandbox prevents external popups without breaking UI)\n• Auto-detects Phone, Android TV/Firestick & PC Emulator on first launch and skips setup screen (zero TV startup lag)\n• TV/Emulator Premium D-pad focus & Mobile/TV search suggestion selection fixes",
   "forceUpdate": true
 }
