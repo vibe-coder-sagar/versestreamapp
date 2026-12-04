@@ -210,6 +210,11 @@ nav .btn{height:40px;padding:0 18px;font-size:14px;border-radius:11px}
 .chapters{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
 .chapters button{all:unset;cursor:pointer;padding:9px 16px;border-radius:99px;border:1px solid var(--line2);font-size:13px;color:var(--mut);transition:.2s}
 .chapters button.on{background:var(--grad);color:#fff;border-color:transparent;font-weight:600;box-shadow:0 6px 20px -6px #FF385C}
+.tour-caption{margin:20px auto 0;max-width:760px;padding:16px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line2);display:flex;align-items:center;gap:14px;text-align:left}
+.tour-caption .tbadge{flex:none;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--grad);color:#fff}
+.tour-caption b{display:block;font-size:15px;color:var(--tx)}
+.tour-caption small{display:block;font-size:13px;color:var(--mut);margin-top:2px}
+@media(max-width:560px){.tour-caption{flex-direction:column;align-items:flex-start;padding:14px 16px}}
 
 /* Bento Features */
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:56px}
@@ -516,12 +521,18 @@ footer a:hover{color:var(--tx)}
     <div class="pbtn" title="Play App Tour Video"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#000"/></svg></div>
   </div>
   <div class="chapters">
-    <button class="on" data-img="assets/app-screenshots/home_screen.jpg">Home UI</button>
-    <button data-img="assets/app-screenshots/sources_screen.jpg">Multi-Search</button>
-    <button data-img="assets/app-screenshots/livetv_screen.jpg">Live TV</button>
-    <button data-img="assets/app-screenshots/music_screen.jpg">Music Hub</button>
-    <button data-img="assets/app-screenshots/details_screen.jpg">Details</button>
-    <button data-img="assets/app-screenshots/servers_screen.jpg">20+ Servers</button>
+    <button class="on">01 · Instant Seek</button>
+    <button>02 · Cinema Controls</button>
+    <button>03 · Multi-Audio &amp; HD</button>
+    <button>04 · Sources &amp; Subtitles</button>
+    <button>05 · Dialogue Boost</button>
+  </div>
+  <div class="tour-caption reveal" id="tourCaption">
+    <span class="tbadge" id="tourLiveBadge">00:00 · Feature 01</span>
+    <div>
+      <b id="tourLiveTitle">Instant Stream &amp; Fast Scrubbing</b>
+      <small id="tourLiveDesc">Adaptive 720p to 1080p Full HD playback with zero-lag timeline seeking on Netflix HD &amp; multi-servers.</small>
+    </div>
   </div>
 </div></section>
 
@@ -743,28 +754,53 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.step-dots').forEach(d=>d.hidden=d.dataset.for!==b.dataset.t);
 });
 
-// Tour video + chapter switcher (screenshots + optional assets/videos/tour.mp4)
-const vid=document.querySelector('[data-tour]'),CH=[0,10,20,30,40,50];
-const centerImg=document.getElementById('tourCenterImg');
+// Tour video + live synced feature definitions (sound strictly muted)
+const vid=document.querySelector('[data-tour]'),CH=[0,6,12,15,18];
+const TOUR_FEATURES=[
+  {badge:'00:00 · Feature 01',title:'Instant Stream & Fast Scrubbing',desc:'Adaptive 720p to 1080p Full HD playback with zero-lag timeline seeking on Netflix HD & multi-servers.'},
+  {badge:'00:06 · Feature 02',title:'Full-Screen Cinema Player Controls',desc:'Clean gesture-friendly player with Lock, Resize, Playback Speed (1.00x), Source Switcher, Tracks & Compressor.'},
+  {badge:'00:12 · Feature 03',title:'Multi-Quality & Dual-Audio Tracks',desc:'Switch resolution (1920x1080, 1280x720, 854x480) and Hindi, English, Korean, Tamil, Telugu & Spanish audio tracks.'},
+  {badge:'00:15 · Feature 04',title:'Sources & Custom Subtitles',desc:'Change stream servers mid-play or load Arabic, Spanish, English [CC] subtitles from local storage or the internet.'},
+  {badge:'00:18 · Feature 05',title:'Audio Compressor & Dialogue Boost',desc:'Built-in -24 dB / +12 dB audio equalizer with Light, Dialogue Boost & Heavy presets for crystal-clear voices.'}
+];
+const tourBadge=document.getElementById('tourLiveBadge'),tourTitle=document.getElementById('tourLiveTitle'),tourDesc=document.getElementById('tourLiveDesc');
+const setTourFeature=i=>{
+  const f=TOUR_FEATURES[i]||TOUR_FEATURES[0];
+  if(tourBadge)tourBadge.textContent=f.badge;
+  if(tourTitle)tourTitle.textContent=f.title;
+  if(tourDesc)tourDesc.textContent=f.desc;
+  document.querySelectorAll('.chapters button').forEach((x,j)=>x.classList.toggle('on',i===j));
+};
 const playTour=()=>{
   if(!vid.src) vid.src='assets/videos/tour.mp4';
+  vid.muted=true;vid.defaultMuted=true;vid.volume=0;
   vid.hidden=false;
   vid.play().catch(()=>{vid.hidden=true});
 };
 document.querySelector('.pbtn').onclick=playTour;
+matchMedia('(prefers-reduced-motion: reduce)').matches||new IntersectionObserver((es,o)=>{
+  if(es[0].isIntersecting){playTour();o.disconnect();}
+},{threshold:.45}).observe(vid.parentElement);
 vid.onplaying=()=>document.querySelector('.pbtn').hidden=true;
 vid.onerror=()=>{vid.hidden=true};
+vid.ontimeupdate=()=>{
+  let i=CH.findLastIndex(t=>vid.currentTime>=t);
+  if(i<0)i=0;
+  setTourFeature(i);
+};
 document.querySelectorAll('.chapters button').forEach((b,i)=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.chapters button').forEach(x=>x.classList.toggle('on',x===b));
-  const img=b.getAttribute('data-img');
-  if(img&&centerImg) centerImg.src=img;
-  if(!vid.hidden && vid.readyState>=1){ vid.currentTime=CH[i]||0; }
+  playTour();
+  setTourFeature(i);
+  const targetTime=CH[i]||0;
+  if(vid.readyState>=1){vid.currentTime=targetTime;}
+  else{vid.addEventListener('loadedmetadata',()=>{vid.currentTime=targetTime;},{once:true});}
 }));
 
-// Hero phone loop video (plays automatically if assets/videos/hero-preview.mp4 exists)
+// Hero phone loop video (sound strictly muted)
 addEventListener('load',()=>{
   const v=document.getElementById('heroVid');
   if(!v||matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData)return;
+  v.muted=true;v.defaultMuted=true;v.volume=0;
   v.src='assets/videos/hero-preview.mp4';
   v.onerror=()=>v.remove();
   v.play().catch(()=>{});
